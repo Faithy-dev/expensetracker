@@ -50,7 +50,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
 
               const SizedBox(height: 24),
 
-              /// PROFILE CARD
+              
               Container(
                 padding: const EdgeInsets.all(16),
                 decoration: _cardDecoration(),

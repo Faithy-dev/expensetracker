@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:solar_icons/solar_icons.dart';
-
 import 'screens/overview_screen.dart';
 import 'screens/budget_screen.dart';
 import 'screens/insights_screen.dart';
@@ -70,7 +69,7 @@ class _AppRootState extends State<AppRoot> {
     );
   }
 
-  /// 🔵 TAB BUILDER
+  
   Widget _buildTab(
     IconData outlineIcon,
     IconData boldIcon,

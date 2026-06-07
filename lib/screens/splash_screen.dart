@@ -23,7 +23,7 @@ class _SplashScreenState extends State<SplashScreen> {
   void initState() {
     super.initState();
 
-    // animation start
+  
     Future.delayed(const Duration(milliseconds: 150), () {
       if (!mounted) return;
       setState(() {
@@ -32,7 +32,7 @@ class _SplashScreenState extends State<SplashScreen> {
       });
     });
 
-    // move to next screen (NO Navigator here)
+    
     Timer(const Duration(seconds: 2), () {
       if (!mounted) return;
       widget.onDone();
